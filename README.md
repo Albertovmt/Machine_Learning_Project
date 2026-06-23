@@ -141,23 +141,10 @@ Random Forest achieved the best overall balance between all metrics, with strong
 
 ---
 
-## Validation
-
-- `GridSearchCV` with `cv=5` for hyperparameter search
-- `cross_val_score` with `cv=10` for final model stability evaluation
-
-```
-Random Forest — cross_val_score (cv=10)
-Mean:  0.731
-Std:   0.049
-```
-
----
-
 ## Project structure
 
 ```
-├── ML_copy.ipynb       # Main notebook
+├── Machine_learning.ipynb       # Main notebook
 ├── Diabetes.csv        # Dataset
 └── README.md           # This file
 ```
